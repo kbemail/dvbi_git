@@ -1,3 +1,3 @@
 # dvbi_git
-This is my repository for my class. 
-This is the conflicting edit
+This is my repository for my class.
+Here I test conflict resolution
